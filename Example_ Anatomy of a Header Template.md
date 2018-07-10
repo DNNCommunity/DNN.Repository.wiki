@@ -10,39 +10,44 @@ _Fig 1. The header from the "metro" template_
 The layout of the **header.html** file is 2 tables. The top table contains the Upload and Moderation button and the Search box. (NOTE: The Upload button and Moderate button will only show if the current user is able to Upload or Moderate files), and the second table contains the Category filter dropdown list, the Sort Order dropdown list and the page navigation controls. Here are the contents of the header.html file …
 
 _Fig 2. Contents of header.html_
-{{<link rel="stylesheet" type="text/css" href="[TEMPLATEIMAGEFOLDER](TEMPLATEIMAGEFOLDER)rtMetro.css" />
+
+```html
+<link rel="stylesheet" type="text/css" href="[TEMPLATEIMAGEFOLDER]Metro.css" />
 <div class='rtHeaderFooter'>
 <table class="rtHeader" cellspacing="0" cellpadding="0" style="width: 100%; padding: 3px;">
 	<tr width="100%">
 		<td class="normal" align="left" width="50%">
-			[UPLOADBUTTON](UPLOADBUTTON)[MODERATEBUTTON](MODERATEBUTTON)&nbsp;
+			[UPLOADBUTTON]MODERATEBUTTON]
 		</td>
 		<td class="normal" style="width: 50%; text-align: right;">
-			[SEARCH](SEARCH)
+			[SEARCH]
 		</td>
 	</tr>
 </table>
 <table class="rtHeader" cellspacing="0" cellpadding="0" style="width: 100%; padding: 3px; margin-bottom: 6px;">
 	<tr width="100%">
 		<td class="normal" style="text-align: left; vertical-align: top; width: 1px; padding-right: 6px;">
-			[LABEL:Categories](LABEL_Categories)<br />
-			[CATEGORIES](CATEGORIES)
+			[LABEL:Categories]<br />
+			[CATEGORIES]
 		</td>
 		<td class="breadcrumb" style="text-align: left; vertical-align: top; width: 1px;">
-			[LABEL:Sort](LABEL_Sort)<br />
-			[SORT](SORT)
+			[LABEL:Sort]<br />
+			[SORT]
 		</td>
 		<td class="breadcrumb" style="text-align: right; vertical-align: bottom;">
-			[PREVIOUSPAGE](PREVIOUSPAGE)&nbsp;[CURRENTPAGE](CURRENTPAGE)&nbsp;[LABEL:of](LABEL_of)&nbsp;[PAGECOUNT](PAGECOUNT)&nbsp;[NEXTPAGE](NEXTPAGE)
+			[PREVIOUSPAGE]&nbsp;[CURRENTPAGE]&nbsp;[LABEL:of]&nbsp;[PAGECOUNT]&nbsp;[NEXTPAGE]
 		</td>
 	</tr>
 </table>
-</div>}}
+</div>
+```
+
 The **header.xml** file is used to apply custom settings to each tag as it’s rendered. In the source code snippet below from the **header.xml** file, you’ll see that the width of the Categories dropdown lists is being set to 150 pixels wide. You can use the **header.xml** file to override the default rendering options for any of the template tokens.
 
 _Fig 3. Snippet from header.xml_
-{{<Object>
-	<Token>[CATEGORIES](CATEGORIES)</Token>
+```xml
+<Object>
+	<Token>[CATEGORIES]</Token>
 	<Settings>
 		<Setting>
 			<Name>CssClass</Name>
@@ -53,6 +58,7 @@ _Fig 3. Snippet from header.xml_
 			<Value>150</Value>
 		</Setting>
 	</Settings>
-</Object>}}
+</Object>
+```
 
 
