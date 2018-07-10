@@ -10,7 +10,7 @@ Figure 1 - Module Definitions
 
 Select 'Upload New Module'. Depending on your container skin there will either be a pull down menu along the top, a link along the bottom, or both.
 
-Figurere 2 - Upload New Module
+Figure 2 - Upload New Module
 
 * Browse to the location on your computer that you saved the DRM .zip file. 
 * Click on the Add link to place the Repository install file in the Upload file box.

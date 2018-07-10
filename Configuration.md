@@ -1,7 +1,5 @@
 # Configuration
 
-## Chapter 3 : Configuration
-
 Adding a Repository Module to your Page
 
 Placing the Repository on a page is the same as placing any other module.
