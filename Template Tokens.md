@@ -5,7 +5,8 @@ NOTE:  ALL tags support a special XML setting called Roles.  Setting this Value 
 There is also a special Token Prefix,  "#" which will display the raw data without surrounding the value with any html tags or attributes.
 
 
-|| TOKEN || DESCRIPTION || SETTING || DEFAULT VALUE ||
+| TOKEN | DESCRIPTION | SETTING | DEFAULT VALUE |
+| ----- | ------------| ------- | ------------- |
 | ITEMID | Item’s Unique ID | none | |
 | EDIT | Hyperlink to edit item | ImageURL | ~/images/edit.gif |
 | TITLE | Item’s Title | CssClass | Head |

@@ -1,8 +1,11 @@
 ## Token Reference
 
 [Template Tokens](Template-Tokens)
-Header Tokens
-Footer Tokens
-Form Tokens
+
+[Header Tokens](Header-Tokens)
+
+[Footer Tokens](Footer-Tokens)
+
+[Form Tokens](Form-Tokens)
 
 
