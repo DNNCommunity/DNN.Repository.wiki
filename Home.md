@@ -13,7 +13,7 @@ Inflected Form(s): plural -ries
 The DotNetNuke® Repository Module (RM) can be used to store a collection of files, images, links or text on a server running the DotNetNuke® framework. While RM can simply be used as an enhanced Documents Module, it can also be used as much more. Through it’s use of a powerful and flexible template system to control the display and maintenance of items, you can use RM to provide file downloads to your visitors, or present a resource directory as a collection of links, or a collection of business cards to provide a business directory, or an image gallery or portfolio, or even a video library with an embedded inline video player.
 
 _Fig 1. Sample Repository Module using the "metro" template to provide file downloads_
-![](Documentation_ Fig1.jpg)
+![Figure 1](Documentation_Fig1.jpg)
 
 RM is not limited to file uploads/downloads. You can even use RM for articles, news or a simple blog. The uses of RM are only limited by your imagination.
 
